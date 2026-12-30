@@ -1,0 +1,8 @@
+# Python dependencies (pip install -r requirements.txt)
+# System dependencies, NOT installed by pip:
+#   - ffmpeg and ffprobe on PATH (render / mp4_integrity)
+#   - a Japanese font (Noto Sans CJK JP; macOS Hiragino and Windows
+#     Yu Gothic / BIZ UDGothic are found automatically, or set
+#     MORNING_NEWS_FONT_PATH to a font file)
+Pillow>=9.1
+numpy>=1.21

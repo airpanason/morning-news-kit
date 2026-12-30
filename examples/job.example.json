@@ -1,0 +1,231 @@
+{
+  "video_name": "morning-avatar_2026-01-01-example.mp4",
+  "date": "2026-01-01",
+  "edition": "morning",
+  "theme": "light",
+  "youtube_title": "【サンプル】朝刊ニュース 2026-01-01",
+  "avan": {
+    "enabled": true,
+    "opening_speaker": "char2",
+    "opening_text": "おはようございます。今日の朝刊です。",
+    "title": "朝刊ニュース",
+    "subtitle": "天気と大きなニュース",
+    "tag": "OPENING",
+    "topics": [
+      "今日の天気",
+      "架空の港町の新しい橋"
+    ]
+  },
+  "tts": {
+    "base_url": "http://127.0.0.1:10101",
+    "pause_turn_sec": 0.3,
+    "pause_slide_sec": 0.3,
+    "speakers": {
+      "char1": {
+        "name": "進行役",
+        "style_id": 0,
+        "speed_scale": 1.03,
+        "intonation_scale": 1.0
+      },
+      "char2": {
+        "name": "問い返し役",
+        "style_id": 0,
+        "speed_scale": 1.08,
+        "intonation_scale": 1.1
+      }
+    }
+  },
+  "bgm": {
+    "file": "bgm/your-bgm.mp3",
+    "volume": 0.09,
+    "target_db": -14.0
+  },
+  "slides": [
+    {
+      "tag": "01 / 本日の天気",
+      "badge": "架空サンプル",
+      "title": "今日の天気（架空のサンプル）",
+      "accent": "#0284C7",
+      "image_path": "slides/slide_01.png",
+      "source": "出典: 架空のサンプルデータ",
+      "weather_table": {
+        "columns": [
+          "午前",
+          "正午",
+          "午後",
+          "夜"
+        ],
+        "sub_headers": [
+          "朝〜昼前",
+          "12時前後",
+          "昼〜夕方",
+          "帰宅時間"
+        ],
+        "rows": [
+          {
+            "region": "東京",
+            "cells": [
+              {
+                "weather": "晴れ",
+                "temp": "12"
+              },
+              {
+                "weather": "晴れ",
+                "temp": "15"
+              },
+              {
+                "weather": "くもり",
+                "temp": "14"
+              },
+              {
+                "weather": "くもり",
+                "temp": "9"
+              }
+            ]
+          },
+          {
+            "region": "神奈川",
+            "cells": [
+              {
+                "weather": "晴れ",
+                "temp": "11"
+              },
+              {
+                "weather": "晴れ",
+                "temp": "14"
+              },
+              {
+                "weather": "くもり",
+                "temp": "13"
+              },
+              {
+                "weather": "雨",
+                "temp": "8"
+              }
+            ]
+          },
+          {
+            "region": "千葉",
+            "cells": [
+              {
+                "weather": "くもり",
+                "temp": "10"
+              },
+              {
+                "weather": "くもり",
+                "temp": "13"
+              },
+              {
+                "weather": "くもり",
+                "temp": "12"
+              },
+              {
+                "weather": "くもり",
+                "temp": "8"
+              }
+            ]
+          },
+          {
+            "region": "埼玉",
+            "cells": [
+              {
+                "weather": "晴れ",
+                "temp": "9"
+              },
+              {
+                "weather": "晴れ",
+                "temp": "13"
+              },
+              {
+                "weather": "晴れ",
+                "temp": "12"
+              },
+              {
+                "weather": "くもり",
+                "temp": "6"
+              }
+            ]
+          }
+        ],
+        "legend": [
+          {
+            "kind": "sunny",
+            "label": "晴れ"
+          },
+          {
+            "kind": "cloudy",
+            "label": "くもり"
+          },
+          {
+            "kind": "rain",
+            "label": "雨"
+          }
+        ],
+        "memo_title": "お出かけメモ",
+        "memo_bullets": [
+          "神奈川は夜に雨の見込みです",
+          "帰りが遅くなる人は傘があると安心です"
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "char1",
+          "text": "まずは今日の天気です。午前から午後は晴れる所が多い見込みです。",
+          "subtitle": "午前から午後は晴れる所が多い見込みです"
+        },
+        {
+          "speaker": "char2",
+          "text": "夜はどうなるの？",
+          "subtitle": "夜はどうなるの？"
+        },
+        {
+          "speaker": "char1",
+          "text": "神奈川では夜に雨の見込みです。傘があると安心です。",
+          "subtitle": "神奈川は夜に雨、傘があると安心です"
+        }
+      ]
+    },
+    {
+      "tag": "02 / 大きなニュース",
+      "title": "架空の港町で新しい橋が開通",
+      "accent": "#059669",
+      "image_path": "slides/slide_02.png",
+      "source": "出典: 架空通信（サンプル）",
+      "sections": [
+        {
+          "title": "何が起きたか",
+          "accent": "#059669",
+          "bullets": [
+            "架空の港町で新しい橋が開通しました",
+            "通勤区間は40分から15分になる見込みです"
+          ]
+        },
+        {
+          "title": "見るポイント",
+          "accent": "#D97706",
+          "bullets": [
+            "開通初日は混雑が予想されます",
+            "数値はすべて架空のサンプルです"
+          ]
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "char1",
+          "text": "今日の大きなニュースは、架空の港町で新しい橋が開通したことです。",
+          "subtitle": "架空の港町で新しい橋が開通しました"
+        },
+        {
+          "speaker": "char2",
+          "text": "橋ができると、通勤はどれくらい楽になるの？",
+          "subtitle": "通勤はどれくらい楽になるの？"
+        },
+        {
+          "speaker": "char1",
+          "text": "従来40分かかっていた区間が、15分になる見込みです。",
+          "subtitle": "40分が15分になる見込みです"
+        }
+      ]
+    }
+  ]
+}

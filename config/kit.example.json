@@ -1,0 +1,40 @@
+{
+  "forbidden_places": [],
+  "forbidden_strings": [],
+  "forbidden_headings": [],
+  "forbidden_patterns": [],
+  "slide_theme": {
+    "accents": [
+      "#0284C7",
+      "#059669",
+      "#D97706",
+      "#7C3AED"
+    ],
+    "background": "#F6FAFF",
+    "body_text": "#1E293B",
+    "card": [
+      255,
+      255,
+      255,
+      248
+    ],
+    "grid_line": [
+      203,
+      218,
+      236,
+      118
+    ],
+    "grid_step": 64,
+    "muted_text": "#475569",
+    "overlay_alpha": 218,
+    "pad_x": 34,
+    "safe_bottom_y": 785,
+    "text": "#0F172A"
+  },
+  "weather_places": [
+    "東京",
+    "神奈川",
+    "千葉",
+    "埼玉"
+  ]
+}

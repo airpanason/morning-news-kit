@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "asserted_at": "2026-01-01T08:30:00+09:00",
+      "confirmed": true,
+      "headline": "検索画面の高速化がマージされました",
+      "id": "pr-101",
+      "source": "架空のリポジトリ（サンプル）",
+      "source_url": "https://example.com/pr/101",
+      "summary": "昨日の夕方にマージされ、今日の朝から本番で有効です",
+      "valid_at": "2026-01-01T08:30:00+09:00"
+    },
+    {
+      "asserted_at": "2026-01-01T08:30:00+09:00",
+      "confirmed": true,
+      "headline": "請求書PDFの修正がレビュー待ちです",
+      "id": "pr-102",
+      "source": "架空のリポジトリ（サンプル）",
+      "source_url": "https://example.com/pr/102",
+      "summary": "2日間レビューが付いていません。期限は明日です",
+      "valid_at": "2026-01-01T08:30:00+09:00"
+    },
+    {
+      "asserted_at": "2026-01-01T08:30:00+09:00",
+      "confirmed": false,
+      "headline": "夜間バッチの遅延が続いています",
+      "id": "ticket-55",
+      "source": "架空のチケット管理（サンプル）",
+      "source_url": "https://example.com/ticket/55",
+      "summary": "原因は未特定です。今日の午後に切り分けの予定です",
+      "valid_at": "2026-01-01T08:30:00+09:00"
+    }
+  ]
+}

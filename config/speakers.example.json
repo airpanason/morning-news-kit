@@ -1,0 +1,17 @@
+{
+  "override_job_style_id": true,
+  "speakers": {
+    "char1": {
+      "intonation_scale": 1.0,
+      "name": "進行役",
+      "speed_scale": 1.03,
+      "style_id": 0
+    },
+    "char2": {
+      "intonation_scale": 1.1,
+      "name": "問い返し役",
+      "speed_scale": 1.08,
+      "style_id": 0
+    }
+  }
+}

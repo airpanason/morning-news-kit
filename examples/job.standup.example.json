@@ -1,0 +1,149 @@
+{
+  "avan": {
+    "enabled": true,
+    "opening_speaker": "char2",
+    "opening_text": "おはようございます。今日の朝会ブリーフです。",
+    "subtitle": "昨日の進みと今日の詰まり",
+    "tag": "OPENING",
+    "title": "朝会ブリーフ",
+    "topics": [
+      "検索画面の高速化がマージ",
+      "請求書PDFの修正がレビュー待ち",
+      "夜間バッチの遅延"
+    ]
+  },
+  "bgm": {
+    "file": "bgm/your-bgm.mp3",
+    "target_db": -14.0,
+    "volume": 0.09
+  },
+  "date": "2026-01-01",
+  "edition": "standup",
+  "slides": [
+    {
+      "accent": "#059669",
+      "badge": "架空サンプル",
+      "dialogue": [
+        {
+          "speaker": "char1",
+          "subtitle": "検索画面の高速化がマージされました",
+          "text": "まず昨日の進みです。検索画面の高速化がマージされました。"
+        },
+        {
+          "speaker": "char2",
+          "subtitle": "もう使える状態なの？",
+          "text": "もう使える状態なの？"
+        },
+        {
+          "speaker": "char1",
+          "subtitle": "今日の朝から本番で有効です",
+          "text": "はい、今日の朝から本番で有効です。"
+        }
+      ],
+      "image_path": "slides/standup_01.png",
+      "sections": [
+        {
+          "accent": "#059669",
+          "bullets": [
+            "検索画面の高速化が昨日の夕方にマージされました",
+            "今日の朝から本番で有効です"
+          ],
+          "title": "何が進んだか"
+        }
+      ],
+      "source": "出典: 架空のリポジトリ（サンプル）",
+      "tag": "01 / 昨日の進み",
+      "title": "検索画面の高速化がマージされました"
+    },
+    {
+      "accent": "#D97706",
+      "dialogue": [
+        {
+          "speaker": "char1",
+          "subtitle": "請求書PDFの修正が2日間レビュー待ちです",
+          "text": "次に詰まりです。請求書PDFの修正が、2日間レビュー待ちです。"
+        },
+        {
+          "speaker": "char2",
+          "subtitle": "誰の判断待ちなの？",
+          "text": "誰の判断待ちなの？"
+        },
+        {
+          "speaker": "char1",
+          "subtitle": "レビュアー未定、今日中に決めます",
+          "text": "レビュアーが未定です。期限は明日なので、今日中に決めます。"
+        }
+      ],
+      "image_path": "slides/standup_02.png",
+      "sections": [
+        {
+          "accent": "#D97706",
+          "bullets": [
+            "2日間レビューが付いていません",
+            "期限は明日です。今日中にレビュアーを決めます"
+          ],
+          "title": "詰まっている所"
+        }
+      ],
+      "source": "出典: 架空のリポジトリ（サンプル）",
+      "tag": "02 / 今日の詰まり",
+      "title": "請求書PDFの修正がレビュー待ちです"
+    },
+    {
+      "accent": "#0284C7",
+      "dialogue": [
+        {
+          "speaker": "char1",
+          "subtitle": "夜間バッチの遅延が続いています",
+          "text": "最後に未確認の項目です。夜間バッチの遅延が続いています。"
+        },
+        {
+          "speaker": "char2",
+          "subtitle": "原因は分かったの？",
+          "text": "原因は分かったの？"
+        },
+        {
+          "speaker": "char1",
+          "subtitle": "原因は未特定、午後に切り分けます",
+          "text": "まだ未特定です。今日の午後に切り分けます。"
+        }
+      ],
+      "image_path": "slides/standup_03.png",
+      "sections": [
+        {
+          "accent": "#0284C7",
+          "bullets": [
+            "原因は未特定です（未確認）",
+            "今日の午後に切り分けの予定です"
+          ],
+          "title": "確認状態"
+        }
+      ],
+      "source": "出典: 架空のチケット管理（サンプル）",
+      "tag": "03 / 未確認",
+      "title": "夜間バッチの遅延が続いています"
+    }
+  ],
+  "theme": "light",
+  "tts": {
+    "base_url": "http://127.0.0.1:10101",
+    "pause_slide_sec": 0.3,
+    "pause_turn_sec": 0.3,
+    "speakers": {
+      "char1": {
+        "intonation_scale": 1.0,
+        "name": "進行役",
+        "speed_scale": 1.03,
+        "style_id": 0
+      },
+      "char2": {
+        "intonation_scale": 1.1,
+        "name": "問い返し役",
+        "speed_scale": 1.08,
+        "style_id": 0
+      }
+    }
+  },
+  "video_name": "standup-brief_2026-01-01-example.mp4",
+  "youtube_title": "【サンプル】朝会ブリーフ 2026-01-01"
+}

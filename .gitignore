@@ -1,0 +1,37 @@
+# personal config (real values stay local)
+config/speakers.json
+config/kit.json
+
+# bring-your-own assets (keep only .gitkeep)
+assets/*/*
+!assets/*/.gitkeep
+bgm/*
+!bgm/.gitkeep
+
+# credentials
+client_secret*.json
+token*.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.aivm
+*.aivmx
+
+# work output (scripts, audio, reports)
+work/
+work_out/
+**/work_out/
+*.mp4
+*.wav
+*.meta.json
+self_qa_report.*
+asr_check_report.json
+*ledger*.jsonl
+*cost*.jsonl
+*memo*.jsonl
+__pycache__/
+examples/slides/*.png
+slides/*.png
+**/slides/*.png
