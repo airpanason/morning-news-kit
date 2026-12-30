@@ -3,11 +3,15 @@
 2人のアバターが天気とニュースを読み上げる、縦型の朝刊動画を作るためのキットです。
 実際に毎日回している朝刊動画の制作・検収の型を、教材として切り出したものです。
 
+紹介動画（2026-12-29版）: https://www.youtube.com/watch?v=80Hg8SsWTm4
+
 ## 考え方
 
 - アバター素材、音声モデル、BGM は各自で用意します。同梱しません
   - アバター: Nano Banana で作る手順を [docs/avatar-nanobanana.md](docs/avatar-nanobanana.md) に書いています
-  - 音声: AivisSpeech の導入手順を [docs/voice-aivisspeech.md](docs/voice-aivisspeech.md) に書いています
+  - 音声: AivisSpeech の導入手順を [docs/voice-aivisspeech.md](docs/voice-aivisspeech.md) に書いています。
+    選択肢として irodori-tts 変換層（`src/irodori_shim.py`）もあり、
+    手順は [docs/voice-irodori.md](docs/voice-irodori.md) に書いています
   - BGM: 月替わり生成の考え方を [docs/bgm.md](docs/bgm.md) に書いています
 - 描画（口パク合成・字幕・スライド）と QA ゲートの型は共通です
 - 個人の設定（話者ID、天気地点、禁止地名、チャンネル名）はコードに入れず、
