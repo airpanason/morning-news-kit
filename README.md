@@ -109,6 +109,7 @@ python src/mp4_integrity.py work/2026-01-01/morning-avatar_2026-01-01.mp4
 B指摘（言い回し・間の好み）は次回メモに残して今回打ち返しません。
 同じB指摘が2週間以内に再発したら、人の判定へ昇格させます。
 実際に踏んだ失敗は [docs/failure-cases.md](docs/failure-cases.md) にまとめています。
+用語は [docs/glossary.md](docs/glossary.md) にまとめています。
 
 ## サポート方針
 
